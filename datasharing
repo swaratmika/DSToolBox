@@ -1,0 +1,26 @@
+---
+title: "Data Sharing"
+author: "swaratmika"
+output: html_document
+---
+
+## Hello, Data Science!
+
+This is my first R markdown file for the Johns Hopkins Data Science
+Specialization. It contains a tiny R code chunk to verify that R,
+RStudio, and GitHub are all working together.
+
+```{r}
+x <- 1:10
+mean(x)
+summary(cars)
+```
+
+## Plot
+
+```{r}
+plot(cars, main = "Stopping distance vs. speed", col = "steelblue",
+     pch = 19)
+```
+
+That's all — the toolbox is ready.
